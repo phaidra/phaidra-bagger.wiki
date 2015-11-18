@@ -2,7 +2,7 @@
 
    1.1 Install Solr version 5.3.1 or newer ( https://cwiki.apache.org/confluence/display/solr/Installing+Solr ) and start it(on ubuntu: solr start). Create solr core at http://localhost:8983/solr/#/~cores/ e.g. my_sorl_core
 
-   1.2 Add in sorl schema file(on ubuntu: installation_directory_of_solr-5.3.1$ vim server/solr/my_sorl_core/conf/managed-schema) in the schema node following configuration
+   1.2 Add in sorl schema file(on ubuntu: installation_directory_of_solr-5.3.1$ vim server/solr/my_sorl_core/conf/managed-schema) in the schema node following configuration:
 
         <field name="assignee" type="string" indexed="true" stored="true"/>
         <field name="bagid" type="string" indexed="true" stored="true"/>
