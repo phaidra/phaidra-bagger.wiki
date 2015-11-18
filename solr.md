@@ -1,4 +1,4 @@
-1. Install Solr and start it(on ubuntu: solr start) . Create solr core at http://localhost:8983/solr/#/~cores/demo e.g. my_sorl_core
+1. Install Solr and start it(on ubuntu: solr start) . Create solr core at http://localhost:8983/solr/#/~cores/ e.g. my_sorl_core
    https://cwiki.apache.org/confluence/display/solr/Installing+Solr
 2. Install MongoDb replica set(for mongo-connector is required at least one)
    https://docs.mongodb.org/manual/tutorial/deploy-replica-set/
