@@ -1,4 +1,72 @@
-1. Install Solr and start it(on ubuntu: solr start) . Create solr core at http://localhost:8983/solr/#/~cores/ e.g. my_sorl_core
+1. Solr
+
+   1.1 Install Solr and start it(on ubuntu: solr start). Create solr core at http://localhost:8983/solr/#/~cores/ e.g. my_sorl_core
+
+   1.2 Add in sorl schema file(on ubuntu:vim server/solr/my_sorl_core/conf/managed-schema) in the schema node following configuration
+
+        <field name="assignee" type="string" indexed="true" stored="true"/>
+        <field name="bagid" type="string" indexed="true" stored="true"/>
+        <field name="created" type="date" indexed="true" stored="true"/>
+        <field name="folderid" type="string" indexed="true" stored="true"/>
+        <field name="label" type="string" indexed="true" stored="true"/>
+        <field name="project" type="string" indexed="true" stored="true"/>
+        <field name="status" type="string" indexed="true" stored="true"/>
+        <field name="ac_number" type="string" indexed="true" stored="true"/>
+        <field name="updated" type="date" indexed="true" stored="true"/>
+
+        <dynamicField name="tags*"  type="string"  indexed="true"  stored="true"/>
+        <field name="bag_tgs" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "tags*" dest = "bag_tgs"/>
+
+
+        <dynamicField name="metadata.dc_indexing.rights*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_rights" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.rights*" dest = "dc_rights"/>
+
+        <dynamicField name="metadata.dc_indexing.creator*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_creator" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.creator*" dest = "dc_creator"/>
+
+        <dynamicField name="metadata.dc_indexing.language*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_language" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.language*" dest = "dc_language"/>
+
+        <dynamicField name="metadata.dc_indexing.date*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_date" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.date*" dest = "dc_date"/>
+
+        <dynamicField name="metadata.dc_indexing.subject*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_subject" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.subject*" dest = "dc_subject"/>
+
+        <dynamicField name="metadata.dc_indexing.description*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_description" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.description*" dest = "dc_description"/>
+
+        <dynamicField name="metadata.dc_indexing.identifier*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_identifier" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.identifier*" dest = "dc_identifier"/>
+
+        <dynamicField name="metadata.dc_indexing.relation*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_relation" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.relation*" dest = "dc_relation"/>
+
+        <dynamicField name="metadata.dc_indexing.title_en*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_title_en" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.title_en*" dest = "dc_title_en"/>
+   
+        <dynamicField name="metadata.dc_indexing.title_de*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_title_de" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.title_de*" dest = "dc_title_de"/>
+
+        <dynamicField name="metadata.dc_indexing.title*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_title" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.title*" dest = "dc_title"/>
+
+        <dynamicField name="metadata.dc_indexing.publisher*"  type="string"  indexed="true"  stored="true"/>
+        <field name="dc_publisher" type="string" indexed="true" stored="true" multiValued="true" />
+        <copyField source = "metadata.dc_indexing.publisher*" dest = "dc_publisher"/>
+
    https://cwiki.apache.org/confluence/display/solr/Installing+Solr
 2. Install MongoDb replica set(for mongo-connector is required at least one)
    https://docs.mongodb.org/manual/tutorial/deploy-replica-set/
