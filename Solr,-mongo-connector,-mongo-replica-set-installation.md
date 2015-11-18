@@ -67,6 +67,7 @@
         <field name="dc_publisher" type="string" indexed="true" stored="true" multiValued="true" />
         <copyField source = "metadata.dc_indexing.publisher*" dest = "dc_publisher"/>
 
+   1.3. Save it and restart Solr(on ubuntu: solr stop and after that solr start)
    https://cwiki.apache.org/confluence/display/solr/Installing+Solr
 2. Install MongoDb replica set(for mongo-connector is required at least one)
    https://docs.mongodb.org/manual/tutorial/deploy-replica-set/
