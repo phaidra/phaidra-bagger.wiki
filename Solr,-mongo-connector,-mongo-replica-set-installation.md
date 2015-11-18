@@ -44,14 +44,14 @@
             # _id may not exist in the doc, if we retrieved it from Solr
             # as part of update.
         
-            """mf mongo-connector extension"""
+            """bagger mongo-connector extension"""
             if 'created' in doc:
                 utc_dt = datetime(1970, 1, 1) + timedelta(seconds=doc['created'])
                 doc['created'] = utc_dt.strftime('%Y-%m-%dT%H:%M:%S.%fZ')
             if 'updated' in doc:
                 utc_dt = datetime(1970, 1, 1) + timedelta(seconds=doc['updated'])
                 doc['updated'] = utc_dt.strftime('%Y-%m-%dT%H:%M:%S.%fZ')
-            """end mf mongo-connector extension"""
+            """end bagger mongo-connector extension"""
         
             if '_id' in doc:
                 doc[self.unique_key] = u(doc.pop("_id"))
