@@ -1,4 +1,4 @@
-1. Install Solr and start it(on ubuntu: solr start)
+1. Install Solr and start it(on ubuntu: solr start) . Create solr core at http://localhost:8983/solr/#/~cores/demo e.g. my_sorl_core
    https://cwiki.apache.org/confluence/display/solr/Installing+Solr
 2. Install MongoDb replica set(for mongo-connector is required at least one)
    https://docs.mongodb.org/manual/tutorial/deploy-replica-set/
@@ -80,3 +80,4 @@
             return flat_doc
 
    3.3. Save and compile it(on ubuntu: python -m py_compile solr_doc_manager.py)
+   3.3. Start mongo-connecter (on ubuntu: mongo-connector -v -m localhost:27017 -t http://localhost:8983/solr/my_solr_core --auto-commit-interval=0 -d custom_solr_doc_manager -n foo3.bags --verbose)
