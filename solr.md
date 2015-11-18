@@ -81,4 +81,4 @@
 
    3.3. Save and compile it(on ubuntu: python -m py_compile solr_doc_manager.py)
 
-   3.4. Start mongo-connecter (on ubuntu: mongo-connector -v -m localhost:27017 -t http://localhost:8983/solr/my_solr_core --auto-commit-interval=0 -d custom_solr_doc_manager -n foo3.bags --verbose)
+   3.4. Start mongo-connecter (on ubuntu: mongo-connector -v -m localhost:27017 -t http://localhost:8983/solr/my_solr_core --auto-commit-interval=0 -d solr_doc_manager -n bagger.bags --verbose)
