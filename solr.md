@@ -78,3 +78,5 @@
                     )
                 return dict((k, v) for k, v in flat_doc.items() if include_field(k))
             return flat_doc
+
+   3.3. Save and compile it(on ubuntu: python -m py_compile custom_solr_doc_manager.py)
