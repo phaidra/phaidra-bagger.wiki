@@ -1,6 +1,6 @@
 1. Solr
 
-   1.1 Install Solr and start it(on ubuntu: solr start). Create solr core at http://localhost:8983/solr/#/~cores/ e.g. my_sorl_core
+   1.1 Install Solr( https://cwiki.apache.org/confluence/display/solr/Installing+Solr ) and start it(on ubuntu: solr start). Create solr core at http://localhost:8983/solr/#/~cores/ e.g. my_sorl_core
 
    1.2 Add in sorl schema file(on ubuntu:vim server/solr/my_sorl_core/conf/managed-schema) in the schema node following configuration
 
@@ -68,7 +68,7 @@
         <copyField source = "metadata.dc_indexing.publisher*" dest = "dc_publisher"/>
 
    1.3. Save it and restart Solr(on ubuntu: solr stop and after that solr start)
-   https://cwiki.apache.org/confluence/display/solr/Installing+Solr
+  
 2. Install MongoDb replica set(for mongo-connector is required at least one)
    https://docs.mongodb.org/manual/tutorial/deploy-replica-set/
    Close existing mongoDb if runing! and then start replica set
