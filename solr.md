@@ -11,7 +11,7 @@
    
    3.1.  Open solr_doc_manager.py solr_doc_manager.py (on ubuntu: /usr/local/lib/python2.7/dist- packages/mongo_connector/doc_managers/solr_doc_manager.py)
    
-   3.2. Modify function _clean_doc to look like this(pay attention to indenting in python!):
+   3.2. Modify function _clean_doc to look like this(pay attention to indentation in python!):
             
 
         def _clean_doc(self, doc, namespace, timestamp):
