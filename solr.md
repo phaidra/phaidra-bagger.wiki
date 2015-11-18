@@ -8,4 +8,4 @@
    Modify&Compile solr_doc_manager.py
    We need do convert 'update' and 'create' fields time formtat to iso8301
 
-3.1. Open doc_managers (on ubuntu: /usr/local/lib/python2.7/dist-  packages/mongo_connector/doc_managers/solr_doc_manager.py)
+   3.1. Open doc_managers (on ubuntu: /usr/local/lib/python2.7/dist-  packages/mongo_connector/doc_managers/solr_doc_manager.py)
