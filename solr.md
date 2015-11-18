@@ -5,10 +5,10 @@
    Close existing mongoDb if runing! and then start replica set
    (on ubuntu: /srv/mongodb$ mongod --port 27017 --dbpath /srv/mongodb/rs0-0)
 3. Install mongodb-connector https://github.com/mongodb-labs/mongo-connector
-   Modify&Compile solr_doc_manager.py
-   We need do convert 'update' and 'create' fields time formtat to iso8301
-
-   3.1. solr_doc_manager.py (on ubuntu: /usr/local/lib/python2.7/dist-  packages/mongo_connector/doc_managers/solr_doc_manager.py)
+   
+  
+   Modify&Compile solr_doc_manager.py solr_doc_manager.py
+   3.1.  Open solr_doc_manager.py solr_doc_manager.py We need do convert 'update' and 'create' fields time formtat to iso8301(on ubuntu: /usr/local/lib/python2.7/dist-  packages/mongo_connector/doc_managers/solr_doc_manager.py)
    3.2. Modify function _clean_doc to look like this(pay attention to indenting in python!):
             
 
