@@ -9,7 +9,7 @@
    We need do convert 'update' and 'create' fields time formtat to iso8301
 
    3.1. solr_doc_manager.py (on ubuntu: /usr/local/lib/python2.7/dist-  packages/mongo_connector/doc_managers/solr_doc_manager.py)
-   3.2. Replace function with this new code:
+   3.2. Modify function _clean_doc to look like this(pay attention to indenting in python!):
     def _clean_doc(self, doc, namespace, timestamp):
         """Reformats the given document before insertion into Solr.
 
