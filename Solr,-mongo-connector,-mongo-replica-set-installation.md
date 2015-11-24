@@ -17,13 +17,11 @@ https://github.com/phaidra/phaidra-bagger/blob/master/etc/mongo-connector/manage
   
    Modify&Compile solr_doc_manager.py,We need do convert 'update' and 'create' fields time formtat to iso8601
    
-   3.1.  Open solr_doc_manager.py (on ubuntu: /usr/local/lib/python2.7/dist- packages/mongo_connector/doc_managers/solr_doc_manager.py)
-   
-   3.2. Modify file solr_doc_manager.py to look like this:
+   3.1. Modify file solr_doc_manager.py (on ubuntu: /usr/local/lib/python2.7/dist- packages/mongo_connector/doc_managers/solr_doc_manager.py) to look like this:
        https://github.com/phaidra/phaidra-bagger/blob/master/etc/mongo-connector/solr_doc_manager.py
 
-   3.3. Save and compile it(on ubuntu: python -m py_compile solr_doc_manager.py)
+   3.2. Save and compile it(on ubuntu: python -m py_compile solr_doc_manager.py)
 
-   3.4. Start mongo-connector (on ubuntu: mongo-connector -v -m localhost:27017 -t http://localhost:8983/solr/my_solr_core --auto-commit-interval=0 -d solr_doc_manager -n bagger.bags --verbose)
+   3.3. Start mongo-connector (on ubuntu: mongo-connector -v -m localhost:27017 -t http://localhost:8983/solr/my_solr_core --auto-commit-interval=0 -d solr_doc_manager -n bagger.bags --verbose)
 
-   3.5  Find errors in mongo-connector.log
+   3.4  Find errors in mongo-connector.log
