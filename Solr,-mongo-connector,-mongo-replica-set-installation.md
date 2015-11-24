@@ -11,7 +11,7 @@ https://github.com/phaidra/phaidra-bagger/blob/master/etc/mongo-connector/manage
 2.  MongoDb replica set
 
    For mongo-connector is required at least one.
-   ( https://docs.mongodb.org/manual/tutorial/deploy-replica-set/ )
+    https://docs.mongodb.org/manual/tutorial/deploy-replica-set/ 
    Close existing mongoDb if runing! and then start replica set
    (on ubuntu: /srv/mongodb$ mongod --port 27017 --dbpath /srv/mongodb/rs0-0)
 3.  Mongodb-connector 
