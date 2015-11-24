@@ -4,7 +4,7 @@
 Notice: Pay attention to create a directory in solr root directory with same name as core (e.g. /Documents/solr-5.3.1/server/solr/my_sorl_core), inside this directory create empty 'data' directory(e.g. /Documents/solr-5.3.1/server/solr/my_sorl_core/data) and for default solr configuration copy config directory from demo core to your core directory. Demo core directory in solr root directory)
 
    1.2 Add in sorl schema file(on ubuntu: installation_directory_of_solr-5.3.1$ vim server/solr/my_sorl_core/conf/managed-schema) in the schema node following configuration:
-https://github.com/phaidra/phaidra-bagger/blob/master/etc/mongo-connector/solr_doc_manager.py
+https://github.com/phaidra/phaidra-bagger/blob/master/etc/mongo-connector/managed-schema
 
    1.3. Save it and restart Solr(on ubuntu: solr stop and after that solr start)
   
