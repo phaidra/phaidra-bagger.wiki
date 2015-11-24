@@ -19,7 +19,7 @@ https://github.com/phaidra/phaidra-bagger/blob/master/etc/mongo-connector/manage
    
    3.1.  Open solr_doc_manager.py (on ubuntu: /usr/local/lib/python2.7/dist- packages/mongo_connector/doc_managers/solr_doc_manager.py)
    
-   3.2. Modify function _clean_doc to look like this:
+   3.2. Modify file solr_doc_manager.py to look like this:
        https://github.com/phaidra/phaidra-bagger/blob/master/etc/mongo-connector/solr_doc_manager.py
 
    3.3. Save and compile it(on ubuntu: python -m py_compile solr_doc_manager.py)
