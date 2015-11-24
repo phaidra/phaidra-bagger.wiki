@@ -16,7 +16,7 @@ https://github.com/phaidra/phaidra-bagger/blob/master/etc/mongo-connector/manage
    (on ubuntu: /srv/mongodb$ mongod --port 27017 --dbpath /srv/mongodb/rs0-0)
 3.  Mongodb-connector 
 
-   https://github.com/mongodb-labs/mongo-connector 
+   Install it from: https://github.com/mongodb-labs/mongo-connector 
    
    Modify&Compile solr_doc_manager.py,We need do convert 'update' and 'create' fields time formtat to iso8601
    
