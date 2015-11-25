@@ -18,7 +18,7 @@ https://github.com/phaidra/phaidra-bagger/blob/master/etc/solr/managed-schema
 
    Install it from: https://github.com/mongodb-labs/mongo-connector 
    
-   Modify&Compile solr_doc_manager.py,We need do convert 'update' and 'create' fields time formtat to iso8601
+   Modify&Compile solr_doc_manager.py,We need do convert 'update' and 'create' fields time format to iso8601
    
    3.1. Modify file solr_doc_manager.py (on ubuntu: /usr/local/lib/python2.7/dist- packages/mongo_connector/doc_managers/solr_doc_manager.py) to look like this:
        https://github.com/phaidra/phaidra-bagger/blob/master/etc/mongo-connector/solr_doc_manager.py
