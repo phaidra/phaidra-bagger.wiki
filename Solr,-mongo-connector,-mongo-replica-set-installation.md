@@ -28,3 +28,5 @@ https://github.com/phaidra/phaidra-bagger/blob/master/etc/solr/managed-schema
    3.3. Start mongo-connector (on ubuntu: mongo-connector -v -m localhost:27017 -t http://localhost:8983/solr/my_solr_core --auto-commit-interval=0 -d solr_doc_manager -n bagger.bags --verbose)
 
    3.4  Find errors in mongo-connector.log
+
+Nice tutorial: http://geniuscarrier.com/real-time-search-with-mongodb-and-solr/
