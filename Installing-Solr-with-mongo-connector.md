@@ -1,5 +1,3 @@
-# Installing Solr with mongo-connector    
-
 All commands are examples from Ubuntu.
 
 ## Solr   
