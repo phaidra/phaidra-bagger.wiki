@@ -68,7 +68,6 @@ At least one MongoDb [replica set](https://docs.mongodb.org/manual/tutorial/depl
     ```bash
     $ mongo-connector -v -m localhost:27017 -t http://localhost:8983/solr/bagger --auto-commit-interval=0 -d solr_doc_manager -n bagger.bags --verbose
     ```    
-
 --auto-commit-interval=0 otherwise it seems as if the updates to mongo records go to solar immediately but the inserts are not.
 
 4.  Check errors in mongo-connector.log
